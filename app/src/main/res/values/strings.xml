@@ -1,4 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AISTUDY X</string>
+    <string name="brand_title">AISTUDY X</string>
+    <string name="brand_subtitle">Your personal AI study lab</string>
+    <string name="brand_badge">BETA</string>
+    <string name="brand_icon_cd">AISTUDY X spark emblem</string>
+    <string name="hero_title_line_1">Turn learning into</string>
+    <string name="hero_title_line_2">a challenge.</string>
+    <string name="hero_subtitle">Paste your notes or a textbook section. Gemini will build a quiz from it.</string>
+    <string name="study_material_label">STUDY MATERIAL</string>
+    <string name="study_material_placeholder">Paste a lesson, notes, or a topic here…</string>
+    <string name="question_count_label">QUESTION COUNT  •  %1$d</string>
+    <string name="difficulty_label">DIFFICULTY</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_mixed">Mixed</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="generate_quiz_cta">GENERATE MY QUIZ</string>
+    <string name="generating_quiz_status">Crafting your quiz with Gemini…</string>
+    <string name="your_quiz_label">YOUR QUIZ</string>
+    <string name="quiz_progress_format">%1$d / %2$d</string>
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+    <string name="finish_button">Finish</string>
+    <string name="score_format">Score: %1$d / %2$d</string>
+    <string name="review_subtitle">Review your answers and explanations.</string>
+    <string name="correct_answer_format">Correct answer: %1$s</string>
+    <string name="your_answer_correct">Your answer: Correct</string>
+    <string name="your_answer_incorrect">Your answer: Incorrect / unanswered</string>
+    <string name="create_another_quiz">Create another quiz</string>
+    <string name="footer_tagline">Built for focused learning • AISTUDY X</string>
+    <string name="footer_icon_cd">Verified study session</string>
+    <string name="refresh_icon_cd">Start a new quiz</string>
+    <string name="error_empty_material">Please paste some study material first.</string>
+    <string name="error_timeout">Generation timed out. Please try again with a shorter passage or fewer questions.</string>
+    <string name="error_empty_response">Gemini returned an empty response. Please try again.</string>
+    <string name="error_generic">Something went wrong generating your quiz. Please try again.</string>
 </resources>
