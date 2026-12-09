@@ -1,0 +1,8 @@
+{
+  "name": "AISTUDY X",
+  "description": "An AI study companion that generates interactive multiple-choice quizzes from your study notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
